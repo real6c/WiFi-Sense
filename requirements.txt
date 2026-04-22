@@ -1,0 +1,6 @@
+opencv-python
+torch
+pandas
+numpy
+pyserial
+ultralytics

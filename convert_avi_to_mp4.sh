@@ -1,0 +1,1 @@
+ffmpeg -i runs/segment/output/seg_render/ground_truth_640.avi -c:v libx264 -c:a aac seg_ground_truth.mp4

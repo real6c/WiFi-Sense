@@ -1,0 +1,21 @@
+# Data files
+*.csv
+*.txt
+!requirements.txt
+!git_add_list.txt
+
+# Model weights
+*.pt
+*.pth
+
+# Video files
+*.mp4
+*.avi
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Runs/logs
+runs/
+bak/

@@ -1,0 +1,1 @@
+ffmpeg -i ground_truth.mp4 -vf scale=640:-1 -c:v libx264 -crf 23 ground_truth_640.mp4
